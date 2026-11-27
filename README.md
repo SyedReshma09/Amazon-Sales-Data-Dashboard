@@ -71,4 +71,8 @@ Revenue Lost = sales value of returned + cancelled orders.
 Shipped = dispatched but not yet delivered.
 1 Lakh = 1,00,000 · 1 Crore = 1,00,00,000. The latest year (2026) is a partial year.
 
+Output Image:
+<img width="1050" height="2706" alt="image" src="https://github.com/user-attachments/assets/d832d01b-d136-42ad-bd4b-27e45cb511fb" />
+
+
 Project brief by SapphireIQ – Brilliant Minds. Intelligent Solutions.
